@@ -36,7 +36,7 @@ gradle :video-api:test :video-android:assembleDebug :video-android:testDebugUnit
 
 The Android backend pins `org.videolan.android:libvlc-all:3.7.7` from Maven Central.
 No AAR or native binary is committed here. See [upstream/source-build details](docs/libvlc.md).
-Original-code licensing remains pending owner selection; see LICENSE.md.
+Original project code is MIT licensed; see [LICENSE.md](LICENSE.md).
 
 ## API and ownership
 
@@ -104,3 +104,5 @@ video rendering, and tests actual MP4 demux/seek/decoder progress over source
 ranges. It also checks a 512 MiB virtual movie without whole-file reads, compressed
 ZIP replay, unknown-length inputs and native container slices. Actual surfaces, sound, subtitles, PiP and remote input remain
 handset acceptance checks.
+
+[Documentation index](docs/README.md) · [Development guidance](AGENTS.md) · [License](LICENSE.md).
