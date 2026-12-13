@@ -1,6 +1,6 @@
 # Source provenance
 
-Original implementations and history: [gretchycat/infinifolder at 9233495](https://github.com/gretchycat/infinifolder/tree/9233495). Existing codecs/renderers are moved without rewriting algorithms; package names and notices are retained for compatibility. VideoView input binding and time-formatting were extracted from VideoPlayerActivity; platform surface, controls, listeners and leases remain host-owned. New adapters describe Stream inputs/actual outputs. Original code is licensed under MIT (LICENSE.md); libVLC and other third-party code retain their own terms.
+Original implementations and history: [gretchycat/infinifolder at 9233495](https://github.com/gretchycat/infinifolder/tree/9233495). Existing codecs/renderers are moved without rewriting algorithms; package names and notices are retained for compatibility. VideoView input binding and time-formatting were extracted from VideoPlayerActivity; platform surface, controls, listeners and leases remain host-owned. New adapters describe Stream inputs/actual outputs. The current original-code declaration is recorded in [LICENSE.md](LICENSE.md); extraction history below remains revision-specific. libVLC and other third-party code retain their own terms.
 
 | Original path | New path | SHA-256 before move |
 | --- | --- | --- |
@@ -21,3 +21,9 @@ clients while the host selects the new backend.
 translate libinfinistream resources into bounded native HTTP reads without
 copying upstream libVLC code or introducing a storage-provider dependency.
 The Android backend owns transport/native sessions; the host owns source leases.
+
+## Documentation audit — 2026-12-04
+
+The original-code license declaration was synchronized verbatim from this
+repository’s locally available `origin/main` revision `71822a944d9931bc378545b0606d0f837cc97b9c`. No new license
+was selected and third-party grants/notices were not changed.

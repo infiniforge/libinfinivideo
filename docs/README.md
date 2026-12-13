@@ -14,3 +14,4 @@ Reusable video playback contracts and Android/libVLC backend.
 - [CAPABILITIES.md](../CAPABILITIES.md) — runtime capability registration and discovery contract.
 - [libvlc.md](libvlc.md) — API, architecture, or behavior details.
 - [SOURCE_PROVENANCE.md](../SOURCE_PROVENANCE.md) — source history, provenance, license, and attribution records.
+- [Original-code license scope](../LICENSE.md).
